@@ -14,8 +14,8 @@ Based in Vietnam. I have hands-on experience in laptop sales, after-sales custom
 | Project | Focus |
 | --- | --- |
 | [nyatymita.com](https://www.nyatymita.com/) | Client website: web operations, responsive UI testing and defect follow-up. Client source code is not published. |
-| **Agent Cleaner** | Windows desktop prototype for analysing AI agent and IDE metadata and identifying potential cleanup candidates. The current release does not delete real user files. |
-| **Office Repair Studio** | Windows desktop prototype for Office file diagnostics, advisory checks and copy-based experiments using generated test files. |
+| [Agent Cleaner](https://github.com/quockhanh3878/agent-cleaner) | Windows desktop prototype for analysing AI agent and IDE metadata and identifying potential cleanup candidates. The current release does not delete real user files. MIT source preview and documented safety tests. |
+| [Office Repair Studio](https://github.com/quockhanh3878/office-repair-studio) | Windows desktop prototype for Office file diagnostics, advisory checks and copy-based experiments using generated test files. MIT source preview, 1,058 regression test executions passed. |
 
 ## My support workflow
 
